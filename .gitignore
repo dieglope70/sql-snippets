@@ -1,0 +1,8 @@
+# dieglope70/sql-snippets
+tmp/
+*.bak
+.DS_Store
+*.swo
+.cache/
+*.db
+*.sqlite
